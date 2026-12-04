@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "For use of the verification scripts, cite this software version and the accompanying paper."
+type: software
+title: "Matroid analogues of Gal's conjecture: verification scripts"
+version: "1.0.0"
+repository-code: "https://github.com/ferroniluis/matroid-gal-computations"
+authors:
+  - family-names: Coron
+    given-names: Basile
+  - family-names: Ferroni
+    given-names: Luis
+  - family-names: Li
+    given-names: Shiyue
+references:
+  - type: unpublished
+    authors:
+      - family-names: Coron
+        given-names: Basile
+      - family-names: Ferroni
+        given-names: Luis
+      - family-names: Li
+        given-names: Shiyue
+    title: "Matroid analogues of Gal's conjecture"
+    year: 2026
+    url: "https://arxiv.org/abs/2604.04550"
